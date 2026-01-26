@@ -1,14 +1,20 @@
 # PREGU — Partial Reasoning Guided by Uncertainty
 
-```txt
-   ____  ____  _____ ____  _   _
-  |  _ \|  _ \| ____/ ___|| | | |
-  | |_) | |_) |  _|| |  _ | | | |
-  |  __/|  _ <| |__| |_| || |_| |
-  |_|   |_| \_\_____\____| \___/
+<div align="center">
+<pre>
+██████╗ ██████╗ ███████╗ ██████╗ ██╗   ██╗
+██╔══██╗██╔══██╗██╔════╝██╔════╝ ██║   ██║
+██████╔╝██████╔╝█████╗  ██║  ███╗██║   ██║
+██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║██║   ██║
+██║     ██║  ██║███████╗╚██████╔╝╚██████╔╝
+╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝  ╚═════╝
 
-   entropy ↑  →  pause  →  latent refine  →  answer ✓
- ```
+entropy: ▁▂▃▄▅▆▇███▇▆▅▄▃▂▁
+             ▲ τ
+             └── pause → latent refine → answer ✓
+</pre>
+</div>
+
 
 <div align="center"> <img src="imgs/solution.png" width="85%" alt="PREGU overview"> <br> <small> <b>PREGU</b> monitors uncertainty during generation and triggers localized latent-space refinement only when the model hesitates. </small> </div>
 
@@ -30,10 +36,14 @@ This repository accompanies the paper:
 
 **Partial Reasoning in Language Models: Search and Refinement Guided by Uncertainty**  
 Murilo da Luz, Bruno Brandão, Luana Martins, Gustavo Oliveira, Bryan de Oliveira, Luckeciano Melo, Telma Soares  
-arXiv:2601.12040 (cs.AI)
+arXiv:2601.12040 (cs.AI)  
 
-- 📄 Paper (arXiv): https://arxiv.org/abs/2601.12040
-- 🌐 HTML: https://arxiv.org/html/2601.12040v1
+Presented at **LaCATODA 2026** — The 10th Linguistic and Cognitive Approaches to Dialog Agents Workshop @ **AAAI-26**, **Jan 20–27, 2026**, Singapore Expo
+
+📄 Paper (arXiv): https://arxiv.org/abs/2601.12040
+
+🌐 HTML: https://arxiv.org/html/2601.12040v1
+
 
 ### TL;DR
 PREGU is a two-stage inference framework that tracks next-token entropy during generation and triggers localized latent-space refinement when uncertainty spikes, aiming to improve the final answer without exhaustive exploration.
