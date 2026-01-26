@@ -103,5 +103,4 @@ If you use this work, please cite:
 ```
 ## License
 
-This repository's text and figures are licensed under **CC BY 4.0**:
-https://creativecommons.org/licenses/by/4.0/
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
